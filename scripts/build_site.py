@@ -11,7 +11,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "sources"
-UPDATED = "7 October 2026"
+UPDATED = "18 October 2026"
 SITE = "https://zsy817.github.io"
 NAV = [("index.html", "Home"), ("publication.html", "Publications"),
        ("award.html", "Awards"), ("service.html", "Service")]
@@ -131,7 +131,7 @@ def page(filename, title, body, description, publication=False):
     </aside>
     <main id="main" tabindex="-1">
       {body}
-      <footer>Last updated: <time datetime="2026-10-07">{UPDATED}</time></footer>
+      <footer>Last updated: <time datetime="2026-10-18">{UPDATED}</time></footer>
     </main>
   </div>
 </body>

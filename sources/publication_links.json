@@ -1,4 +1,12 @@
 {
+  "J42": {
+    "title": "Dynamic Beam Management for HAPs-assisted LEO Satellite Communication System",
+    "doi": "https://doi.org/10.1109/tcomm.2026.3742855"
+  },
+  "J41": {
+    "title": "Covert ISAC: From Hiding Communication to Communication-and-Sensing State Covertness",
+    "doi": "https://doi.org/10.1109/lcomm.2026.3743055"
+  },
   "J40": {
     "title": "Mimic Covert Communication in Non-Terrestrial Networks with Partial Warden Location",
     "doi": "https://doi.org/10.1109/tmc.2026.3737846"
