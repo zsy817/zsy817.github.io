@@ -1,13 +1,13 @@
 {
-  "J42": {
+  "J41": {
     "title": "Dynamic Beam Management for HAPs-assisted LEO Satellite Communication System",
     "doi": "https://doi.org/10.1109/tcomm.2026.3742855"
   },
-  "J41": {
+  "J40": {
     "title": "Covert ISAC: From Hiding Communication to Communication-and-Sensing State Covertness",
     "doi": "https://doi.org/10.1109/lcomm.2026.3743055"
   },
-  "J40": {
+  "J43": {
     "title": "Mimic Covert Communication in Non-Terrestrial Networks with Partial Warden Location",
     "doi": "https://doi.org/10.1109/tmc.2026.3737846"
   },
@@ -43,29 +43,31 @@
     "title": "Maintaining Predictable QoS for Online Service Provisioning in Non-Terrestrial Networks via Safe Transfer Learning",
     "doi": "https://doi.org/10.1109/ton.2025.3631083"
   },
-  "J31": {
+  "J28": {
     "title": "Matchmaker: Maintaining QoS-aware and Predictable Load Balancing Performance for LEO Mega-Constellations",
     "doi": "https://doi.org/10.1109/tcomm.2025.3618176"
   },
-  "J30": {
+  "J31": {
     "title": "FARS: Elevating Rate-Splitting Multiple Access in Non-Territorial Networks with Intelligent Fluid Antenna System",
     "doi": "https://doi.org/10.1109/jsac.2025.3614211",
-    "recognitions": [{
-      "label": "IEEE ComSoc Best Readings",
-      "url": "https://www.comsoc.org/publications/best-readings/reconfigurable-antennas-reliable-communications",
-      "description": "Best Readings in Reconfigurable Antennas for Reliable Communications (September 2026).",
-      "verification": "public-source"
-    }]
+    "recognitions": [
+      {
+        "label": "IEEE ComSoc Best Readings",
+        "url": "https://www.comsoc.org/publications/best-readings/reconfigurable-antennas-reliable-communications",
+        "description": "Best Readings in Reconfigurable Antennas for Reliable Communications (September 2026).",
+        "verification": "public-source"
+      }
+    ]
   },
-  "J29": {
+  "J30": {
     "title": "MetaRS: A Self-Intelligent Rate-Splitting Approach for Co-Existing Space-Air-Ground Integrated Networks",
     "doi": "https://doi.org/10.1109/twc.2025.3605429"
   },
-  "J28": {
+  "J27": {
     "title": "Mobility-Aware Multicast Orchestration for Low-Altitude UAVs with Integrated Terrestrial and Non-Terrestrial Networks",
     "doi": "https://doi.org/10.1109/tcomm.2025.3591176"
   },
-  "J27": {
+  "J26": {
     "title": "Constellation as a Service: Tailored Connectivity Management in Direct-Satellite-to-Device Networks",
     "doi": "https://doi.org/10.1109/mcom.001.2500138",
     "recognitions": [
@@ -87,15 +89,15 @@
       }
     ]
   },
-  "J26": {
+  "J25": {
     "title": "SPACECACHE+: Towards Pervasive Content Delivery via Low-Earth Orbit Mega-Constellations",
     "doi": "https://doi.org/10.1109/tsc.2025.3592385"
   },
-  "J25": {
+  "J24": {
     "title": "Rate-Splitting Multiple Access for Near Field Communications with Imperfect CSIT and SIC",
     "doi": "https://doi.org/10.1109/tcomm.2025.3585513"
   },
-  "J24": {
+  "J29": {
     "title": "Fast-Adaptive Beamforming for Rate-Splitting Multiple Access-aided Space-Air-Ground Integrated Networks with Few-Shot Samples",
     "doi": "https://doi.org/10.1109/twc.2025.3581899"
   },
@@ -106,12 +108,14 @@
   "J22": {
     "title": "Personalizing Rate-Splitting in Vehicular Communication via Large Multi-Modal Model",
     "doi": "https://doi.org/10.1007/s11432-024-4423-4",
-    "recognitions": [{
-      "label": "SCIENTIA SINICA Informationis · 精选文章导读",
-      "url": "https://doi.org/10.1360/SSI-2025-0539",
-      "description": "Featured in 中国科学：信息科学 (SCIENTIA SINICA Informationis), 精选文章导读, 2026, 56(3): 741–742. Guide: 基于多模态大模型的个性化速率拆分在车联网中的应用.",
-      "verification": "public-source"
-    }]
+    "recognitions": [
+      {
+        "label": "SCIENTIA SINICA Informationis · 精选文章导读",
+        "url": "https://doi.org/10.1360/SSI-2025-0539",
+        "description": "Featured in 中国科学：信息科学 (SCIENTIA SINICA Informationis), 精选文章导读, 2026, 56(3): 741–742. Guide: 基于多模态大模型的个性化速率拆分在车联网中的应用.",
+        "verification": "public-source"
+      }
+    ]
   },
   "J21": {
     "title": "Spatio-Temporal Mixing for Computational Offloading in Satellite Edge Networks with Channel Uncertainty",
@@ -144,38 +148,40 @@
   "J14": {
     "title": "Transformer-based channel prediction for rate-splitting multiple access-enabled vehicle-to-everything communication",
     "doi": "https://doi.org/10.1109/twc.2024.3395670",
-    "recognitions": [{
-      "label": "Nature Reviews Electrical Engineering · Research Highlight",
-      "url": "https://www.nature.com/articles/s44287-024-00065-2",
-      "description": "Research Highlight: Rate-splitting multiple-access-enabled V2X communications, Nature Reviews Electrical Engineering 1, 357 (4 June 2024).",
-      "verification": "public-source"
-    }]
+    "recognitions": [
+      {
+        "label": "Nature Reviews Electrical Engineering · Research Highlight",
+        "url": "https://www.nature.com/articles/s44287-024-00065-2",
+        "description": "Research Highlight: Rate-splitting multiple-access-enabled V2X communications, Nature Reviews Electrical Engineering 1, 357 (4 June 2024).",
+        "verification": "public-source"
+      }
+    ]
   },
   "J13": {
     "title": "Urban Internet of Electric Vehicle Parking System for Vehicle-to-Grid Scheduling: Formulation and Distributed Algorithm",
     "doi": "https://doi.org/10.1109/tvt.2023.3304718"
   },
-  "J12": {
+  "J11": {
     "title": "Efficient embedding of service function chains in space-division multiplexing elastic optical networks",
     "doi": "https://doi.org/10.1016/j.comnet.2023.109869"
   },
-  "J11": {
+  "J10": {
     "title": "Rate Splitting Multiple Access-based Satellite-Vehicular Communication System: A Non-cooperative Game Theoretical Approach",
     "doi": "https://doi.org/10.1109/ojcoms.2023.3240163"
   },
-  "J10": {
+  "J9": {
     "title": "Revisiting the modulation format selection problem in crosstalk-aware SDM-EONs",
     "doi": "https://doi.org/10.1016/j.comnet.2022.109524"
   },
-  "J9": {
+  "J8": {
     "title": "Efficient Rate-Splitting Multiple Access for the Internet of Vehicles: Federated Edge Learning and Latency Minimization",
     "doi": "https://doi.org/10.1109/jsac.2023.3240716"
   },
-  "J8": {
+  "J7": {
     "title": "Location Constrained Virtual Optical Network Embedding in Space-Division Multiplexing Elastic Optical Networks",
     "doi": "https://doi.org/10.1016/j.comnet.2022.109475"
   },
-  "J7": {
+  "J12": {
     "title": "Segment Routing for Traffic Engineering and Effective Recovery in Low-Earth Orbit Satellite Constellations",
     "doi": "https://doi.org/10.1016/j.dcan.2022.09.022"
   },
@@ -230,5 +236,21 @@
   "C1": {
     "title": "Effective utilization of transponder in elastic CD-ROADM optical networks with traffic grooming",
     "doi": "https://doi.org/10.1109/acp.2018.8595732"
+  },
+  "J45": {
+    "title": "Meteor Burst Covert Communication in Integrated Satellite-Terrestrial Networks: Waveform Design and Performance Analysis",
+    "doi": "https://doi.org/10.1109/jsac.2026.3768091"
+  },
+  "J44": {
+    "title": "VISTA: Mitigating the Ground Station Bottleneck in LEO Constellations via Robust Receding-Horizon Assignment",
+    "doi": "https://doi.org/10.1109/tmc.2026.3765190"
+  },
+  "J42": {
+    "title": "Meteor Burst Communication-Enabled IoT Data Collection in Low-Altitude Wireless Networks",
+    "doi": "https://doi.org/10.1109/mcom.001.2600112"
+  },
+  "C8": {
+    "title": "Burst-Aware Joint Channel Estimation and Decay Prediction for Meteor Burst Communications",
+    "doi": "https://doi.org/10.1109/pimrc69400.2026.11711810"
   }
 }

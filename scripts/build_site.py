@@ -11,7 +11,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "sources"
-UPDATED = "18 October 2026"
+UPDATED = "31 December 2026"
 SITE = "https://zsy817.github.io"
 NAV = [("index.html", "Home"), ("publication.html", "Publications"),
        ("award.html", "Awards"), ("service.html", "Service")]
@@ -131,7 +131,7 @@ def page(filename, title, body, description, publication=False):
     </aside>
     <main id="main" tabindex="-1">
       {body}
-      <footer>Last updated: <time datetime="2026-10-18">{UPDATED}</time></footer>
+      <footer>Last updated: <time datetime="2026-12-31">{UPDATED}</time></footer>
     </main>
   </div>
 </body>
@@ -186,7 +186,7 @@ def home(entries, links):
     ))
     paragraphs = [paragraph.strip() for paragraph in source.split("\n\n") if paragraph.strip().startswith(("I am ", "My research ", "I serve "))]
     about = "\n".join(f"<p>{inline(paragraph)}</p>" for paragraph in paragraphs)
-    selected = "\n".join(paper_html(next(entry for entry in entries if entry["id"] == label), links, True) for label in ("J33", "J30", "J9"))
+    selected = "\n".join(paper_html(next(entry for entry in entries if entry["id"] == label), links, True) for label in ("J33", "J31", "J8"))
     return f'''<header class="profile">
         <img class="portrait" src="img/zsy.jpg" alt="Portrait of Shengyu Zhang" width="150" height="200">
         <div class="profile-info">
@@ -242,12 +242,17 @@ def publications(entries, links):
     for kind, heading in kinds:
         subset = [entry for entry in entries if entry["kind"] == kind]
         output.append(f'<section class="publication-section" data-section="{kind}"><h2>{heading}</h2>')
-        kind_years = [""] if kind == "under-review" else sorted({entry["year"] for entry in subset}, reverse=True)
-        for year in kind_years:
-            group = subset if not year else [entry for entry in subset if entry["year"] == year]
+        groups = {}
+        for entry in subset:
+            label = ""
+            if kind == "journal":
+                label = entry["year"] if int(entry["year"]) >= 2023 else "Before 2023"
+            groups.setdefault(label, []).append(entry)
+        for label, group in groups.items():
             output.append('<div class="publication-year-group">')
-            if year:
-                output.append(f'<h3 id="{kind}-{year}">{year}</h3>')
+            if label:
+                slug = label.lower().replace(" ", "-")
+                output.append(f'<h3 id="{kind}-{slug}">{label}</h3>')
             output.append('<ul class="publication-list">')
             output.extend(paper_html(entry, links) for entry in group)
             output.append('</ul></div>')
@@ -259,17 +264,17 @@ def build(output=ROOT):
     output.mkdir(parents=True, exist_ok=True)
     entries = parse_publications()
     ids = [entry["id"] for entry in entries]
-    expected = {f"J{i}" for i in range(1, 45)} | {f"C{i}" for i in range(1, 8)}
+    expected = {f"J{i}" for i in range(1, 47)} | {f"C{i}" for i in range(1, 9)}
     assert len(ids) == len(set(ids)) == len(expected) and set(ids) == expected, "Publication records are missing or duplicated"
     review_numbers = [int(entry["id"][1:]) for entry in entries if entry["kind"] == "under-review"]
     journal_numbers = [int(entry["id"][1:]) for entry in entries if entry["kind"] == "journal"]
     assert not review_numbers or min(review_numbers) > max(journal_numbers), "Under-review journals must have the largest journal numbers"
-    assert next(entry for entry in entries if entry["id"] == "J40")["kind"] == "journal"
+    assert next(entry for entry in entries if entry["id"] == "J43")["kind"] == "journal"
     links = json.loads((SOURCES / "publication_links.json").read_text())
     (output / "index.html").write_text(page("index.html", "Home", home(entries, links), "Shengyu Zhang, Full Professor at Xidian University. Research on non-terrestrial networks, digital twins, and intelligent wireless systems."))
     (output / "publication.html").write_text(page("publication.html", "Publications", publications(entries, links), "Journal and conference publications by Shengyu Zhang, including research on satellite networks, rate-splitting, and digital twins.", True))
     (output / "award.html").write_text(page("award.html", "Honors and Awards", '<header class="page-heading"><h1>Honors and Awards</h1></header>\n' + source_sections("awards.jemdoc"), "Research awards, scholarships, and teaching honors received by Shengyu Zhang."))
-    (output / "service.html").write_text(page("service.html", "Academic Service", '<header class="page-heading"><h1>Academic Service</h1></header>\n' + source_sections("service.jemdoc"), "Editorial appointments, conference organization, technical committees, and invited talks by Shengyu Zhang."))
+    (output / "service.html").write_text(page("service.html", "Academic Service", '<header class="page-heading"><h1>Academic Service</h1></header>\n' + source_sections("service.jemdoc"), "Editorial appointments, conference organization, and invited talks by Shengyu Zhang."))
     print(f"Built 4 pages; preserved {len(entries)} publication records.")
 
 
